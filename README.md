@@ -7,9 +7,9 @@ def add_numbers(a, b):
     # Return the sum of two numbers (Filip).
     return a + b
 
-    a = 5
-    b = 6
-    print(add_numbers(a,b))
+a = 5
+b = 6
+print(add_numbers(a,b))
 
 
 def format_summary(student_name, total):
