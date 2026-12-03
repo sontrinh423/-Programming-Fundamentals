@@ -1,16 +1,18 @@
-# Son Trinh
+# Son Trinh, Filip Rotim
 # A simple Python program with a few small functions to test
 # adding code, committing changes, and pushing to a private GitHub repository.
 
 
 def add_numbers(a, b):
-    """Return the sum of two numbers."""
+    # Return the sum of two numbers (Filip).
+    a = 5
+    b = 6
     return a + b
 
 
 def format_summary(student_name, total):
-    """Create a short summary message."""
-    return f"Student: {student_name} | Total score: {total}"
+    # Create a short summary message.
+    return "Student: ", student_name, "Total score: ", total
 
 
 if __name__ == "__main__":
