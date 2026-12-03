@@ -17,18 +17,19 @@ def format_summary(student_name, total):
     return "Student: ", student_name, "Total score: ", total
 
 student = input("Enter your name: ")
-total = int(input("Enter your total score: "))
+grade = int(input("Enter your total grade: "))
+if grade > 100 or grade < 0:
+    print("error restart the program")
 
-print(format_summary(student, total))
+print("Student: ", student, "Grade: ", grade,)
 
 
-if __name__ == "__main__":
-    name = input("Enter your name: ").strip() or "Student"
+name = input("Enter your name: ")
 
-    try:
-        score_one = float(input("Enter first score: "))
-        score_two = float(input("Enter second score: "))
-        total_score = add_numbers(score_one, score_two)
-        print(format_summary(name, total_score))
-    except ValueError:
-        print("Please enter valid numbers for both scores.")
+score_one = float(input("Enter first score: "))
+score_two = float(input("Enter second score: "))
+
+total_score = score_one + score_two
+
+print("Hello", name + ", your total score is:", total_score)
+
