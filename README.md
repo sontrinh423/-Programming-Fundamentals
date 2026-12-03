@@ -16,6 +16,11 @@ def format_summary(student_name, total):
     # Create a short summary message.
     return "Student: ", student_name, "Total score: ", total
 
+student = input("Enter your name: ")
+total = int(input("Enter your total score: "))
+
+print(format_summary(student, total))
+
 
 if __name__ == "__main__":
     name = input("Enter your name: ").strip() or "Student"
