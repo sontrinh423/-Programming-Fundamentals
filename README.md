@@ -1,4 +1,4 @@
-# Son Trinh, Filip Rotim
+# Ngoc Son Trinh, Filip Rotim
 # A simple Python program with a few small functions to test
 # adding code, committing changes, and pushing to a private GitHub repository.
 
